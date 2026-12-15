@@ -1,0 +1,504 @@
+{
+  "format": 1,
+  "revision": 49,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+      "number": "24113",
+      "name": "SAHAN",
+      "kana": "サハン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "5759c487-fbeb-48e4-9f04-2ecebaa83be1",
+          "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "64c652a5-b6fe-4d3e-b13e-77ef6dc68ab0",
+          "subjectId": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "412dfe60-ab2d-44ad-a467-b26b50feb892",
+          "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+          "start": "2026-12-08",
+          "end": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "6258519f-b5c7-417f-81d7-b5951593136d",
+      "number": "24110",
+      "name": "SHERON",
+      "kana": "シェロン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "3e605e9e-422b-439c-9cb6-97f524af56f4",
+          "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "ee49624f-07f5-44d8-a65b-c644d3016096",
+          "subjectId": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "ec96c302-82bf-4c9b-904d-6792751edfe8",
+          "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+      "name": "3-1pm",
+      "year": "2026"
+    },
+    {
+      "id": "f085a8e6-6ea8-4afc-8334-f54697a9fa92",
+      "name": "3-1am",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+      "code": "ABC001",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+      "code": "ABC002",
+      "name": "デジタルマーケティング",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "643c320e-1941-438b-803c-e4e27e0f9b3f",
+      "date": "2026-12-08",
+      "period": "PM2",
+      "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+      "subjectId": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "3-1pm",
+      "subjectName": "システム開発",
+      "teacherName": "管理者（確認用）"
+    },
+    {
+      "id": "aedc3013-f26c-4cda-b176-285dd163621f",
+      "date": "2026-12-08",
+      "period": "PM1",
+      "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+      "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "3-1pm",
+      "subjectName": "デジタルマーケティング",
+      "teacherName": "管理者（確認用）"
+    }
+  ],
+  "attendance": {
+    "643c320e-1941-438b-803c-e4e27e0f9b3f": {
+      "version": 1,
+      "records": {
+        "6258519f-b5c7-417f-81d7-b5951593136d": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ec446f50-b79b-41cd-a199-cd5230f7c870": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T05:57:15.813Z",
+      "updatedBy": "admin"
+    },
+    "aedc3013-f26c-4cda-b176-285dd163621f": {
+      "version": 1,
+      "records": {
+        "6258519f-b5c7-417f-81d7-b5951593136d": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ec446f50-b79b-41cd-a199-cd5230f7c870": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T06:28:17.416Z",
+      "updatedBy": "admin"
+    }
+  },
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "b7aa8eb7-ce1b-4f00-9002-57fbc4a616c8",
+      "time": "2026-12-08T05:47:09.132Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "JSON読込",
+      "target": "all",
+      "before": null,
+      "after": {
+        "students": 0,
+        "lessons": 0
+      },
+      "reason": "確認して復元"
+    },
+    {
+      "id": "c140e139-8991-4186-bc24-33a6c77a1ea6",
+      "time": "2026-12-08T05:48:33.817Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+      "before": null,
+      "after": {
+        "id": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+        "name": "3-1pm",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "05dc4e2e-e87f-4bcd-ac1e-7f28fee12813",
+      "time": "2026-12-08T05:50:08.442Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+      "before": null,
+      "after": {
+        "id": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+        "code": "ABC001",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "149b0bfc-3d9c-4116-8e1a-33bc60f0dd9c",
+      "time": "2026-12-08T05:50:56.999Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+      "before": null,
+      "after": {
+        "id": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+        "number": "24113",
+        "name": "SAHAN",
+        "kana": "サハン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5759c487-fbeb-48e4-9f04-2ecebaa83be1",
+            "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "64c652a5-b6fe-4d3e-b13e-77ef6dc68ab0",
+            "subjectId": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "412dfe60-ab2d-44ad-a467-b26b50feb892",
+            "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+            "start": "2026-12-08",
+            "end": "2026-12-31"
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "956fcec1-a9da-4f7e-9548-3ed750d7382e",
+      "time": "2026-12-08T05:51:34.809Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "f085a8e6-6ea8-4afc-8334-f54697a9fa92",
+      "before": null,
+      "after": {
+        "id": "f085a8e6-6ea8-4afc-8334-f54697a9fa92",
+        "name": "3-1am",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "21f751cf-1ed0-458a-a5cd-3e08a55804e2",
+      "time": "2026-12-08T05:51:56.086Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+      "before": null,
+      "after": {
+        "id": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+        "code": "ABC002",
+        "name": "デジタルマーケティング",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "5a3ec9a4-a1a2-44cd-8355-a82aeff47cd5",
+      "time": "2026-12-08T05:52:47.032Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "6258519f-b5c7-417f-81d7-b5951593136d",
+      "before": null,
+      "after": {
+        "id": "6258519f-b5c7-417f-81d7-b5951593136d",
+        "number": "24110",
+        "name": "SHERON",
+        "kana": "シェロン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "3e605e9e-422b-439c-9cb6-97f524af56f4",
+            "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "ee49624f-07f5-44d8-a65b-c644d3016096",
+            "subjectId": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "ec96c302-82bf-4c9b-904d-6792751edfe8",
+            "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "9525610a-cca0-4734-abc4-dc43106c05c4",
+      "time": "2026-12-08T05:55:01.009Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "643c320e-1941-438b-803c-e4e27e0f9b3f",
+      "before": null,
+      "after": {
+        "id": "643c320e-1941-438b-803c-e4e27e0f9b3f",
+        "date": "2026-12-08",
+        "period": "PM2",
+        "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+        "subjectId": "9368e4fe-adb3-4d3f-bcd0-c35e89f81260",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "3-1pm",
+        "subjectName": "システム開発",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "c6ddf61f-7985-4d8a-84e8-2e1a08b1e364",
+      "time": "2026-12-08T05:55:17.749Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "aedc3013-f26c-4cda-b176-285dd163621f",
+      "before": null,
+      "after": {
+        "id": "aedc3013-f26c-4cda-b176-285dd163621f",
+        "date": "2026-12-08",
+        "period": "PM1",
+        "classId": "32955dc9-5500-4c3b-b8fc-89e4bdac35c1",
+        "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "3-1pm",
+        "subjectName": "デジタルマーケティング",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "a7d4d3c7-6627-4047-9c0b-d54d96205335",
+      "time": "2026-12-08T05:57:15.813Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "643c320e-1941-438b-803c-e4e27e0f9b3f",
+      "before": {
+        "studentId": "6258519f-b5c7-417f-81d7-b5951593136d",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "6258519f-b5c7-417f-81d7-b5951593136d",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    },
+    {
+      "id": "50b2db94-5701-4c19-9a88-9dac2bd2ab34",
+      "time": "2026-12-08T05:57:15.813Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "643c320e-1941-438b-803c-e4e27e0f9b3f",
+      "before": {
+        "studentId": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    },
+    {
+      "id": "b6dae28f-815a-478b-a3f8-010417ec00ec",
+      "time": "2026-12-08T06:05:28.069Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "履修追加",
+      "target": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+      "before": null,
+      "after": {
+        "id": "412dfe60-ab2d-44ad-a467-b26b50feb892",
+        "subjectId": "5741f7c7-eba3-4ab8-a76b-53033ee55f6f",
+        "start": "2026-12-08",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "26039093-1d9e-40b5-93fc-6697506e5ee5",
+      "time": "2026-12-08T06:28:17.416Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "aedc3013-f26c-4cda-b176-285dd163621f",
+      "before": {
+        "studentId": "6258519f-b5c7-417f-81d7-b5951593136d",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "6258519f-b5c7-417f-81d7-b5951593136d",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    },
+    {
+      "id": "3b6e7db3-f1d8-4509-894e-a5a346662671",
+      "time": "2026-12-08T06:28:17.416Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "aedc3013-f26c-4cda-b176-285dd163621f",
+      "before": {
+        "studentId": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "ec446f50-b79b-41cd-a199-cd5230f7c870",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
